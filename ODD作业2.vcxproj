@@ -123,7 +123,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="主函数.cpp" />
+    <ClCompile Include="ComputerExam_System.cpp" />
+    <ClCompile Include="Filling_Question.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Question.cpp" />
+    <ClCompile Include="Select_Question.cpp" />
+    <ClCompile Include="Shortanswer_Question.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ComputerExam_System.h" />
+    <ClInclude Include="Filling_Question.h" />
+    <ClInclude Include="Question.h" />
+    <ClInclude Include="Select_Question.h" />
+    <ClInclude Include="Shortanswer_Question.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

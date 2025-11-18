@@ -15,8 +15,40 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="主函数.cpp">
+    <ClCompile Include="main.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="ComputerExam_System.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Question.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Question.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Filling_Question.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Shortanswer_Question.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ComputerExam_System.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Question.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Question.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Filling_Question.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Shortanswer_Question.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
