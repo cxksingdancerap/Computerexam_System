@@ -8,5 +8,7 @@ using namespace std;
 #include<vector>
 class ComputerExam_System {
 public:
-
-}
+	vector<Question*> m_Questions;
+	void init();
+	~ComputerExam_System();
+};
