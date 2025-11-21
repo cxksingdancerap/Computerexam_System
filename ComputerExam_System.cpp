@@ -65,8 +65,11 @@ void ComputerExam_System::startExam() {
 		bool ret = (*it)->answer();
 		if(ret) {
 			this->score += 10;
-            cout << "参考答案："<<(*it)->m_answer << endl;
+            cout <<"回答正确!"<< "参考答案："<<(*it)->m_answer << endl;
 		} 
+        else {
+			cout << "回答错误!" << "参考答案：" << (*it)->m_answer << endl;
+        }
 	}
 }
 ComputerExam_System::~ComputerExam_System() {
