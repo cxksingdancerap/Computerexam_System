@@ -40,12 +40,9 @@ void ComputerExam_System::init() {
             cout << "警告：无效的题型ID " << ID << endl;
             continue;
         }
-
         this->m_Questions.push_back(q);
     }
-
     ifs.close();
-    cout << "成功加载 " << m_Questions.size() << " 道题目" << endl;
 }
 void ComputerExam_System::startExam() {
 	for(vector<Question*>::iterator it = this->m_Questions.begin(); it != this->m_Questions.end(); it++) {
