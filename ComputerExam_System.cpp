@@ -1,5 +1,10 @@
 #include"ComputerExam_System.h"
-
+class MyCompare {
+public:
+    bool operator()(Question* q1, Question* q2) {
+        return q1->m_ID < q2->m_ID;
+	}
+};
 void ComputerExam_System::init() {
     this->score = 0;
     ifstream ifs;
@@ -43,13 +48,24 @@ void ComputerExam_System::init() {
         this->m_Questions.push_back(q);
     }
     ifs.close();
+    if (this->m_Questions.size() > 10) {
+		random_shuffle(this->m_Questions.begin(), this->m_Questions.end());
+        this->m_Questions.resize(10);
+        sort(this->m_Questions.begin(), this->m_Questions.end(), MyCompare());
+    }
 }
 void ComputerExam_System::startExam() {
 	for(vector<Question*>::iterator it = this->m_Questions.begin(); it != this->m_Questions.end(); it++) {
-		(*it)->show();
+        if ((*it)->m_ID == 1) {
+
+        }
+		size_t questionNumber = distance(this->m_Questions.begin(), it) + 1;
+        cout << "第 " << questionNumber << " 题： ";
+        (*it)->show();
 		bool ret = (*it)->answer();
 		if(ret) {
 			this->score += 10;
+            cout << "参考答案："<<(*it)->m_answer << endl;
 		} 
 	}
 }

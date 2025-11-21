@@ -1,7 +1,9 @@
 #include<iostream>
 using namespace std;
 #include"ComputerExam_System.h"
+#include<random>
 int main() {
+	srand((unsigned int)time(NULL));
 	cout << "ÄúºÃ£¬Çë¿ªÊ¼´ð¾í" << endl;
 	ComputerExam_System ces;
 	ces.init();

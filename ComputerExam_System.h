@@ -9,6 +9,7 @@ using namespace std;
 #define FILENAME "Exam_Questions.txt"
 #include<string>
 #include<fstream>
+#include<algorithm>
 class ComputerExam_System {
 public:
 	vector<Question*> m_Questions;
